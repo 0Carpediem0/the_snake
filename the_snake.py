@@ -48,7 +48,7 @@ class GameObject:
     body_color - цвет объекта.
     """
 
-    def __init__(self, position, body_color):
+    def __init__(self, position=GRID_CENTER, body_color=None):
         self.position = position
         self.body_color = body_color
 
